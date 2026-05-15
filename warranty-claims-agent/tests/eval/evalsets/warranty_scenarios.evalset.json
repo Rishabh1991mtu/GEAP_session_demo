@@ -1,0 +1,20 @@
+{
+  "eval_set_id": "warranty_scenarios",
+  "name": "Warranty Claims Scenarios",
+  "description": "Tests intake, eligibility, and parts check workflows for OEM warranty claims.",
+  "eval_cases": [
+    {
+      "eval_id": "happy_path_claim",
+      "conversation": [
+        {
+          "invocation_id": "inv_1",
+          "user_content": { "parts": [{ "text": "I want to file a claim. My ID is C-123 and Serial is SN-100. The unit is not cooling." }] },
+          "final_response": {
+            "role": "model",
+            "parts": [{ "text": "I've verified your Platinum warranty for SN-100 is active. I also found that the Compressor (PART-001) is in stock and covered. Your claim is pre-approved." }]
+          }
+        }
+      ]
+    }
+  ]
+}
